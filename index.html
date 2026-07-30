@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Financeiro</title>
+    <style type="text/css" media="screen">
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #F5F8FF;
+        }
+        
+        .formulario {
+            width: 400px; /*largura*/
+            background-color: white; /*cor de fundo*/
+            display: flex; /*Exibição Flexível*/
+            flex-direction: column; /*flex-direção*/
+            padding: 80px; /*preenchimento*/
+            border-radius: 10px; /*raio-da-borda*/
+            margin: 0 auto; /*margin*/
+        }
+
+        .formulario .nome-titulo {
+            background-color: #ffffff;
+            padding: 20px;
+            margin: 0px;
+            display: flex;
+            justify-content: center;
+            word-spacing: -1.5px;
+            line-height: px;
+
+        }
+        .formulario .sub-titulo {
+            background-color: #ffffff;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+            padding: 0px;
+
+        }
+
+        .formulario input {
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        .formulario #entrar {
+            background-color: #FF7C12;
+            color: white;
+            font-weight: bold;
+            border-radius: 10px;
+            border: 0;
+            cursor: pointer; /* Criar maozinha*/
+            text-transform: uppercase;
+        }
+
+        .formulario .check {
+            display: flex;
+        }
+
+        .formulario #entrar:hover {
+            background-color: #FF7C12;
+        }
+
+        .alert {
+            width: 100%;
+            border-radius: 10px;
+            border: 1px solid #c7c7c7;
+            padding: 10px;
+            margin-bottom: 10px;
+            display: none;
+        }
+
+        .alert.success {
+            background-color: #85ff00;
+        }
+
+        .alert.error {
+            border: 1px solid #fddddd;
+            background-color: #FEF2F2;
+        }
+
+        .check-esqueceu {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+
+        .formulario .semconta {
+            background-color: #f6f6f6;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+        .formulario .imagem {
+           display: block;
+            margin-left: auto;
+            margin-right: auto;
+            width: 100px;
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+</head>
+<!--HTML-->
+<body>
+
+<form class="formulario">
+    <img class="imagem" src="images.jpeg"/>
+    <h1 class="nome-titulo">Minhas Finanças</h1>
+    <div class="alert success"> Login realizado com sucesso!</div>
+    <div class="alert error">
+        <strong>Falha na autenticação</strong><br/>
+        E-mail ou senha incorretos. Por favor, tente novamente.
+    </div>
+
+    <p class="sub-titulo">Gerencie suas despesas de forma simples</p>
+    <label for="email">E-mail</label>
+    <input type="email" class="inputs" name="email" id="email" placeholder="Digite seu e-mail">
+    <label for="senha">Senha</label>
+    <input type="password" class="inputs" name="senha" id="senha" placeholder="Digite sua senha">
+
+    <div class="check-esqueceu">
+        <div class="check">
+            <input type="checkbox" name="checkbox" id="checkbox">
+            <label for="checkbox">Lembrar de mim</label>
+        </div>
+        <div class="link">
+            <a href="http://www.google.com">Esqueceu a senha?</a>
+        </div>
+    </div>
+    <input type="button" name="entrar" id="entrar" value="Entrar">
+    <p class="semconta">Ainda não tem uma conta?&nbsp;<a href="#">Cadastre-se</a> </p>
+</form>
+
+
+</body>
+</html>
